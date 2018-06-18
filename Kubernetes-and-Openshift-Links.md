@@ -5,3 +5,4 @@
 
 ### Persistence Volumes
 * [PV Snapshotting in K8s](https://blog.jetstack.io/blog/volume-snapshotting/)
+* [Persistent Volume Snapshots - Openshift Docs](https://docs.openshift.org/latest/install_config/persistent_storage/persistent_volume_snapshots.html)
