@@ -4,6 +4,6 @@
 ![Windows Path](https://i.ibb.co/30gdnYV/ubuntu-path.jpg)
 4. Open `ConEmu` and open setting
 
-![conemu image](https://i.ibb.co/Ch0zhwq/conemu.jpg)
+![conemu image](https://i.ibb.co/bzdPz6x/conemu.jpg)
 
 Specify `C:\Users\veekakum\AppData\Local\Microsoft\WindowsApps\ubuntu1804.exe` like above screenshot
