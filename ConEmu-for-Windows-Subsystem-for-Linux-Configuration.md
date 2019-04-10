@@ -1,0 +1,9 @@
+1. Install Windows subsystem for Linux from Windows Store
+2. Download `ConEmu` https://conemu.github.io/
+3. Goto `C:\Users\veekakum\AppData\Local\Microsoft\WindowsApps` and verify you should see like `ubuntu1084.exe`
+![Windows Path](https://i.ibb.co/30gdnYV/ubuntu-path.jpg)
+4. Open `ConEmu` and open setting
+
+![conemu image](https://i.ibb.co/Ch0zhwq/conemu.jpg)
+
+Specify `C:\Users\veekakum\AppData\Local\Microsoft\WindowsApps\ubuntu1804.exe` like above screenshot
