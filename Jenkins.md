@@ -68,3 +68,13 @@ $ ssh-copy-id jenkins@hydrogen
 # On Build Server
 $ ssh-copy-id jenkins@lithium
 ```
+#### Troubleshooting/Error
+To resolve below dependency error which may get at time of upgrade of Jenkins
+```
+Dependency errors:
+Some plugins could not be loaded due to unsatisfied dependencies. Fix these issues and restart Jenkins to restore the functionality provided by these plugins.
+...
+```
+* Get `hpi` file from [here](https://updates.jenkins-ci.org/download/plugins/git-client/)
+* Upload `hpi` file Jenkins: `Jenkins Manager`->`Plugin Manager`->`Advanced Tab`->`Upload Plugin`;Upload hpi file
+* [Source](https://stackoverflow.com/questions/39070521/how-to-get-rid-of-dependency-errors-loading-jenkins)
