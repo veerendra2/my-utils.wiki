@@ -1,4 +1,4 @@
-# My Tips & Tricks
+# Tips & Tricks
 ## Kubernetes
   * [SSL-Configuration-for-Service-AWS-ELB](https://github.com/veerendra2/my-utils/wiki/SSL-Configuration-for-Service-(Kubernetes)-AWS-ELB)
   * [Volume Snapshotting](https://blog.jetstack.io/blog/volume-snapshotting/)
