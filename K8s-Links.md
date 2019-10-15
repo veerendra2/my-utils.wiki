@@ -7,4 +7,4 @@
 * https://kubernetes.io/docs/concepts/
 * https://medium.com/@pmvk/tips-to-crack-certified-kubernetes-administrator-cka-exam-c949c7a9bea1
 * http://kubernetesbyexample.com/
-*https://cka-exam.blog/
+* https://cka-exam.blog/
