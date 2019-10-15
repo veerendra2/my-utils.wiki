@@ -8,3 +8,8 @@
 * https://medium.com/@pmvk/tips-to-crack-certified-kubernetes-administrator-cka-exam-c949c7a9bea1
 * http://kubernetesbyexample.com/
 * https://cka-exam.blog/
+### Volume Snapshotting
+* https://blog.jetstack.io/blog/volume-snapshotting/
+### Helm
+* http://technosophos.com/2017/11/20/securing-helm.html
+* https://engineering.bitnami.com/articles/helm-security.html
