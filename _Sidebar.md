@@ -12,6 +12,7 @@
 ## Linux Tips
   * [Bootable Pendrive With dd](https://github.com/veerendra2/my-utils/wiki/Create-Bootable-Pendrive-with-dd)
   * [Change Network Interface Name](https://github.com/veerendra2/my-utils/wiki/Change-Network-Interface-Name)
+  * [Virtual Box Install on UEFI](https://github.com/veerendra2/my-utils/wiki/Enroll-keys-to-UEFI---VirtualBox)
 
 ## Jenkins
   * [Installation & Config](https://github.com/veerendra2/my-utils/wiki/Jenkins)
