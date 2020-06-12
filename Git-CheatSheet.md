@@ -7,3 +7,7 @@ $ git branch -a
   remotes/origin/master
   remotes/origin/release/1.0
 ```
+## Track Files
+```
+git add -A
+```
