@@ -16,3 +16,7 @@ $ git switch foo
 ```
 git add -A
 ```
+## Move head to a commit
+```
+$ git reset --hard 4b15534
+```
