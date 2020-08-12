@@ -16,6 +16,7 @@
   * [Enroll keys to UEFI](https://github.com/veerendra2/my-utils/wiki/Enroll-keys-to-UEFI---VirtualBox)
   * [My Git Cheatsheet](https://github.com/veerendra2/my-utils/wiki/Git-CheatSheet)
   * [Make prompt non intractive](https://github.com/veerendra2/my-utils/wiki/Make-prompts-non-interative-during-instllation)
+  * [Create self-signed certificates](https://github.com/veerendra2/my-utils/wiki/Create-Self-Signed-Certificates)
 
 ## Jenkins
   * [Installation & Config](https://github.com/veerendra2/my-utils/wiki/Jenkins)
