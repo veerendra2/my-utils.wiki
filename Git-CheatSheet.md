@@ -14,7 +14,11 @@ $ git switch foo
 
 ## Track Files
 ```
-git add -A
+$ git add -A
+```
+## Create a branch from another branch
+```
+$ git checkout -b <sub-branch> branch
 ```
 ## Move head to a commit
 ```
